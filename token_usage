@@ -1,0 +1,62 @@
+curl -X GET https://ai-proxy.lab.epam.com/v1/deployments/gpt-35-turbo/limits -H "Api-Key: d99c6d76e9b2438ea40741d7c1f7c357"
+
+
+
+Invoke-RestMethod -Uri "https://ai-proxy.lab.epam.com/v1/deployments/gpt-35-turbo/limits" `
+    -Headers @{"Api-Key" = "d99c6d76e9b2438ea40741d7c1f7c357"} `
+    -Method GET
+	
+	
+Invoke-RestMethod -Uri "https://ai-proxy.lab.epam.com/v1/deployments/gpt-4o/limits" `
+    -Headers @{"Api-Key" = "d99c6d76e9b2438ea40741d7c1f7c357"} `
+    -Method GET
+	
+	
+	
+	
+	
+	
+	
+#######################################################
+
+
+ Invoke-RestMethod -Uri "https://ai-proxy.lab.epam.com/v1/deployments/gpt-35-turbo/limits" `
+    -Headers @{"Api-Key" = "d99c6d76e9b2438ea40741d7c1f7c357"} `
+    -Method GET
+
+
+minuteTokenStats : @{total=1200000; used=0}
+dayTokenStats    : @{total=10000000; used=1389}
+weekTokenStats   : @{total=9223372036854775807; used=42681}
+monthTokenStats  : @{total=9223372036854775807; used=42681}
+hourRequestStats : @{total=9223372036854775807; used=2}
+dayRequestStats  : @{total=9223372036854775807; used=7}
+
+
+
+PS C:\Users\Satyaprasad_Dakinedi> Invoke-RestMethod -Uri "https://ai-proxy.lab.epam.com/v1/deployments/gpt-4o/limits" `
+>>     -Headers @{"Api-Key" = "d99c6d76e9b2438ea40741d7c1f7c357"} `
+>>     -Method GET
+
+
+minuteTokenStats : @{total=240000; used=0}
+dayTokenStats    : @{total=2000000; used=6017}
+weekTokenStats   : @{total=9223372036854775807; used=6017}
+monthTokenStats  : @{total=9223372036854775807; used=6017}
+hourRequestStats : @{total=9223372036854775807; used=13}
+dayRequestStats  : @{total=9223372036854775807; used=27}
+
+
+
+PS C:\Users\Satyaprasad_Dakinedi>
+PS C:\Users\Satyaprasad_Dakinedi> Invoke-RestMethod -Uri "https://ai-proxy.lab.epam.com/v1/deployments/gpt-4o/limits" `
+>>     -Headers @{"Api-Key" = "d99c6d76e9b2438ea40741d7c1f7c357"} `
+>>     -Method GET
+
+
+minuteTokenStats : @{total=240000; used=957}
+dayTokenStats    : @{total=2000000; used=208606}
+weekTokenStats   : @{total=9223372036854775807; used=211024}
+monthTokenStats  : @{total=9223372036854775807; used=211024}
+hourRequestStats : @{total=9223372036854775807; used=13}
+dayRequestStats  : @{total=9223372036854775807; used=170}
