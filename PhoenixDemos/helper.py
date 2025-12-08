@@ -4,6 +4,7 @@ import yaml
 import json
 from typing import Dict, Any, Optional
 
+
 def get_openai_api_key() -> str:
     """
     Get OpenAI API key from environment variable or config file
